@@ -1,0 +1,123 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Khung chính */
+.container {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+/* Hiệu ứng chữ */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.highlight {
+  color: #4a6cf7;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 1.2rem;
+  font-weight: normal;
+  color: #555;
+  margin-bottom: 15px;
+  margin-top: 35px;
+  line-height: 1.5;
+}
+
+.skills {
+  margin-top: 40px;
+}
+
+.skills h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.skills table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.skills th, .skills td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.skills th {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+}
+
+.progress {
+  width: 100%;
+  background: #f0f0f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 20px;
+  background: linear-gradient(90deg, #4CAF50, #81C784);
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  line-height: 20px;
+}
+
+
+/* Ảnh đại diện */
+.container img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #4a6cf7;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+
+.container img:hover {
+  transform: scale(1.05);
+}
+
+/* Hiệu ứng vào */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.footer p {
+  margin-top: 35px;
+}
